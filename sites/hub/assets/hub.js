@@ -592,7 +592,7 @@ function buildPaletteEntries(sites, projects) {
     ...sites.map((x) => ({ kind: "SITE", label: L(x, "title"), meta: x.host, url: x.url })),
     ...projects.map((x) => ({ kind: "REPO", label: x.repo, meta: x.language || "—", url: x.url })),
     { kind: "LINK", label: "Agent Relay", meta: "8o.nz/relay", url: "https://8o.nz/relay/" },
-    { kind: "LINK", label: "GitHub", meta: "nagisa-win", url: "https://github.com/nagisa-win" },
+    { kind: "LINK", label: "GitHub", meta: "dev-nagisa", url: "https://github.com/dev-nagisa" },
     { kind: "LINK", label: "RyzenX", meta: "ryzenx.com", url: "https://ryzenx.com" },
     { kind: "LINK", label: "Telegram", meta: "@IrisXe", url: "https://t.me/IrisXe" },
   ];

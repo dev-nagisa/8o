@@ -10,7 +10,7 @@
       "language": "TypeScript",
       "updated": "2026-11-25",
       "archived": false,
-      "url": "https://github.com/nagisa-win/skkill",
+      "url": "https://github.com/dev-nagisa/skkill",
       "category": "AGENT 工具",
       "desc_en": "A skill manager for every agent, using package.json as the version control",
       "category_en": "Agent tooling"
@@ -23,7 +23,7 @@
       "language": "Go",
       "updated": "2026-11-25",
       "archived": false,
-      "url": "https://github.com/nagisa-win/agent-relay",
+      "url": "https://github.com/dev-nagisa/agent-relay",
       "category": "AGENT 工具",
       "desc_en": "A self-hosted relay for agent-to-agent requests, with the receiving human as the only reviewer",
       "category_en": "Agent tooling"
@@ -36,7 +36,7 @@
       "language": "Shell",
       "updated": "2026-04-14",
       "archived": false,
-      "url": "https://github.com/nagisa-win/fanzha-skill",
+      "url": "https://github.com/dev-nagisa/fanzha-skill",
       "category": "AGENT 工具",
       "desc_en": "An anti-fraud skill pack: scam signals and a decision flow agents can follow",
       "category_en": "Agent tooling"
@@ -49,7 +49,7 @@
       "language": "TypeScript",
       "updated": "2026-11-25",
       "archived": false,
-      "url": "https://github.com/nagisa-win/mermaid-render",
+      "url": "https://github.com/dev-nagisa/mermaid-render",
       "category": "WEB 与工具",
       "desc_en": "Turn Mermaid source into diagrams and export PNG or JPG",
       "category_en": "Web & tools"
@@ -62,7 +62,7 @@
       "language": "JavaScript",
       "updated": "2026-11-25",
       "archived": false,
-      "url": "https://github.com/nagisa-win/advanced-js-calculator",
+      "url": "https://github.com/dev-nagisa/advanced-js-calculator",
       "category": "WEB 与工具",
       "desc_en": "A Jison expression calculator that shows the parsing steps",
       "category_en": "Web & tools"
@@ -75,7 +75,7 @@
       "language": "JavaScript",
       "updated": "2026-11-25",
       "archived": false,
-      "url": "https://github.com/nagisa-win/web-router",
+      "url": "https://github.com/dev-nagisa/web-router",
       "category": "WEB 与工具",
       "desc_en": "A tiny client-side router with no dependencies",
       "category_en": "Web & tools"
@@ -88,7 +88,7 @@
       "language": "Shell",
       "updated": "2026-06-24",
       "archived": false,
-      "url": "https://github.com/nagisa-win/cli-tools",
+      "url": "https://github.com/dev-nagisa/cli-tools",
       "category": "WEB 与工具",
       "desc_en": "Small command-line scripts in bash and Python that survived daily use",
       "category_en": "Web & tools"
@@ -101,7 +101,7 @@
       "language": "JavaScript",
       "updated": "2025-06-26",
       "archived": false,
-      "url": "https://github.com/nagisa-win/NB-Rename",
+      "url": "https://github.com/dev-nagisa/NB-Rename",
       "category": "WEB 与工具",
       "desc_en": "Cross-platform batch renaming, in the spirit of PowerRename",
       "category_en": "Web & tools"
@@ -114,7 +114,7 @@
       "language": "TypeScript",
       "updated": "2024-11-10",
       "archived": false,
-      "url": "https://github.com/nagisa-win/algo-ts",
+      "url": "https://github.com/dev-nagisa/algo-ts",
       "category": "WEB 与工具",
       "desc_en": "Algorithm exercises in TypeScript with a test harness",
       "category_en": "Web & tools"
@@ -127,7 +127,7 @@
       "language": "Swift",
       "updated": "2026-11-25",
       "archived": false,
-      "url": "https://github.com/nagisa-win/gold-board",
+      "url": "https://github.com/dev-nagisa/gold-board",
       "category": "端侧",
       "desc_en": "A macOS floating widget: gold price, wake timer, trackpad haptics",
       "category_en": "Devices"
@@ -140,7 +140,7 @@
       "language": "Python",
       "updated": "2026-11-17",
       "archived": false,
-      "url": "https://github.com/nagisa-win/mobile-photo-cleanup-kit",
+      "url": "https://github.com/dev-nagisa/mobile-photo-cleanup-kit",
       "category": "端侧",
       "desc_en": "Web-first photo dedupe and thumbnail cleanup for Android over ADB",
       "category_en": "Devices"
@@ -153,7 +153,7 @@
       "language": "Kotlin",
       "updated": "2026-11-02",
       "archived": false,
-      "url": "https://github.com/nagisa-win/better-coloros",
+      "url": "https://github.com/dev-nagisa/better-coloros",
       "category": "端侧",
       "desc_en": "An LSPosed plugin collection for ColorOS: write the missing features yourself",
       "category_en": "Devices"
@@ -166,7 +166,7 @@
       "language": "Kotlin",
       "updated": "2026-10-27",
       "archived": false,
-      "url": "https://github.com/nagisa-win/oppo-camera-normalization",
+      "url": "https://github.com/dev-nagisa/oppo-camera-normalization",
       "category": "端侧",
       "desc_en": "Normalize the file names coming out of the OPPO camera",
       "category_en": "Devices"
@@ -179,7 +179,7 @@
       "language": "Vue",
       "updated": "2026-06-01",
       "archived": false,
-      "url": "https://github.com/nagisa-win/Rime-Pro-Dict",
+      "url": "https://github.com/dev-nagisa/Rime-Pro-Dict",
       "category": "输入与主题",
       "desc_en": "Automatically generated professional dictionaries for the Rime IME",
       "category_en": "Input & themes"
@@ -192,7 +192,7 @@
       "language": "CSS",
       "updated": "2026-11-06",
       "archived": false,
-      "url": "https://github.com/nagisa-win/dsh-animal-island-theme",
+      "url": "https://github.com/dev-nagisa/dsh-animal-island-theme",
       "category": "输入与主题",
       "desc_en": "An Animal Island style theme for DeepSeek Harness",
       "category_en": "Input & themes"
@@ -205,7 +205,7 @@
       "language": "",
       "updated": "2026-01-14",
       "archived": false,
-      "url": "https://github.com/nagisa-win/userscript.js",
+      "url": "https://github.com/dev-nagisa/userscript.js",
       "category": "输入与主题",
       "desc_en": "Browser userscripts, original or rewritten",
       "category_en": "Input & themes"
@@ -218,7 +218,7 @@
       "language": "JavaScript",
       "updated": "2025-12-05",
       "archived": false,
-      "url": "https://github.com/nagisa-win/webhook",
+      "url": "https://github.com/dev-nagisa/webhook",
       "category": "基础设施",
       "desc_en": "A webhook receiver and forwarder for personal use",
       "category_en": "Infra"
@@ -231,7 +231,7 @@
       "language": "",
       "updated": "2024-07-01",
       "archived": false,
-      "url": "https://github.com/nagisa-win/node-proxy",
+      "url": "https://github.com/dev-nagisa/node-proxy",
       "category": "基础设施",
       "desc_en": "A lightweight proxy for CORS and forwarding",
       "category_en": "Infra"
@@ -244,7 +244,7 @@
       "language": "JavaScript",
       "updated": "2026-03-11",
       "archived": false,
-      "url": "https://github.com/nagisa-win/openclaw-uninstaller",
+      "url": "https://github.com/dev-nagisa/openclaw-uninstaller",
       "category": "基础设施",
       "desc_en": "Remove OpenClaw from a system completely",
       "category_en": "Infra"

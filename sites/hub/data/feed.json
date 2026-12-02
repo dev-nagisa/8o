@@ -4,7 +4,7 @@
       "repo": "gold-board",
       "desc": "macOS 桌面浮窗：金价走势、唤醒定时器、触控板震动提醒",
       "at": "2026-11-25",
-      "url": "https://github.com/nagisa-win/gold-board",
+      "url": "https://github.com/dev-nagisa/gold-board",
       "language": "Swift",
       "stars": 1,
       "desc_en": "A macOS floating widget: gold price, wake timer, trackpad haptics"
@@ -13,7 +13,7 @@
       "repo": "web-router",
       "desc": "一个很小的客户端路由，零依赖",
       "at": "2026-11-25",
-      "url": "https://github.com/nagisa-win/web-router",
+      "url": "https://github.com/dev-nagisa/web-router",
       "language": "JavaScript",
       "stars": 3,
       "desc_en": "A tiny client-side router with no dependencies"
@@ -22,7 +22,7 @@
       "repo": "advanced-js-calculator",
       "desc": "用 Jison 写的表达式计算器，解析过程可视化",
       "at": "2026-11-25",
-      "url": "https://github.com/nagisa-win/advanced-js-calculator",
+      "url": "https://github.com/dev-nagisa/advanced-js-calculator",
       "language": "JavaScript",
       "stars": 0,
       "desc_en": "A Jison expression calculator that shows the parsing steps"
@@ -31,7 +31,7 @@
       "repo": "mermaid-render",
       "desc": "Mermaid 代码即时出图，支持导出 PNG / JPG",
       "at": "2026-11-25",
-      "url": "https://github.com/nagisa-win/mermaid-render",
+      "url": "https://github.com/dev-nagisa/mermaid-render",
       "language": "TypeScript",
       "stars": 1,
       "desc_en": "Turn Mermaid source into diagrams and export PNG or JPG"
@@ -40,7 +40,7 @@
       "repo": "agent-relay",
       "desc": "自托管的中转站：不同人的 agent 之间交换请求，由接收方本人审核",
       "at": "2026-11-25",
-      "url": "https://github.com/nagisa-win/agent-relay",
+      "url": "https://github.com/dev-nagisa/agent-relay",
       "language": "Go",
       "stars": 0,
       "desc_en": "A self-hosted relay for agent-to-agent requests, with the receiving human as the only reviewer"
@@ -49,7 +49,7 @@
       "repo": "skkill",
       "desc": "给所有 agent 用的技能管理器，拿 package.json 当版本控制",
       "at": "2026-11-25",
-      "url": "https://github.com/nagisa-win/skkill",
+      "url": "https://github.com/dev-nagisa/skkill",
       "language": "TypeScript",
       "stars": 2,
       "desc_en": "A skill manager for every agent, using package.json as the version control"
@@ -58,7 +58,7 @@
       "repo": "mobile-photo-cleanup-kit",
       "desc": "Web 优先的安卓照片去重与缩略图清理，走 ADB",
       "at": "2026-11-17",
-      "url": "https://github.com/nagisa-win/mobile-photo-cleanup-kit",
+      "url": "https://github.com/dev-nagisa/mobile-photo-cleanup-kit",
       "language": "Python",
       "stars": 0,
       "desc_en": "Web-first photo dedupe and thumbnail cleanup for Android over ADB"
@@ -67,7 +67,7 @@
       "repo": "dsh-animal-island-theme",
       "desc": "DeepSeek Harness 的动物岛风格主题",
       "at": "2026-11-06",
-      "url": "https://github.com/nagisa-win/dsh-animal-island-theme",
+      "url": "https://github.com/dev-nagisa/dsh-animal-island-theme",
       "language": "CSS",
       "stars": 0,
       "desc_en": "An Animal Island style theme for DeepSeek Harness"
@@ -76,7 +76,7 @@
       "repo": "better-coloros",
       "desc": "ColorOS 的 LSPosed 插件合集：缺什么功能自己写",
       "at": "2026-11-02",
-      "url": "https://github.com/nagisa-win/better-coloros",
+      "url": "https://github.com/dev-nagisa/better-coloros",
       "language": "Kotlin",
       "stars": 0,
       "desc_en": "An LSPosed plugin collection for ColorOS: write the missing features yourself"
@@ -85,7 +85,7 @@
       "repo": "oppo-camera-normalization",
       "desc": "把 OPPO 相机的输出文件名规范化",
       "at": "2026-10-27",
-      "url": "https://github.com/nagisa-win/oppo-camera-normalization",
+      "url": "https://github.com/dev-nagisa/oppo-camera-normalization",
       "language": "Kotlin",
       "stars": 0,
       "desc_en": "Normalize the file names coming out of the OPPO camera"
@@ -96,49 +96,49 @@
       "repo": "gold-board",
       "tag": "v1.0.1",
       "name": "国内金价 v1.0.1",
-      "url": "https://github.com/nagisa-win/gold-board/releases/tag/v1.0.1",
+      "url": "https://github.com/dev-nagisa/gold-board/releases/tag/v1.0.1",
       "at": "2026-11-25"
     },
     {
       "repo": "gold-board",
       "tag": "v1.0.0",
       "name": "国内金价 v1.0.0",
-      "url": "https://github.com/nagisa-win/gold-board/releases/tag/v1.0.0",
+      "url": "https://github.com/dev-nagisa/gold-board/releases/tag/v1.0.0",
       "at": "2026-11-24"
     },
     {
       "repo": "better-coloros",
       "tag": "v1.1.0",
       "name": "Release v1.1.0",
-      "url": "https://github.com/nagisa-win/better-coloros/releases/tag/v1.1.0",
+      "url": "https://github.com/dev-nagisa/better-coloros/releases/tag/v1.1.0",
       "at": "2026-11-02"
     },
     {
       "repo": "oppo-camera-normalization",
       "tag": "v1.0.0",
       "name": "Release v1.0.0",
-      "url": "https://github.com/nagisa-win/oppo-camera-normalization/releases/tag/v1.0.0",
+      "url": "https://github.com/dev-nagisa/oppo-camera-normalization/releases/tag/v1.0.0",
       "at": "2026-10-27"
     },
     {
       "repo": "oppo-camera-normalization",
       "tag": "v1.0.1",
       "name": "Release v1.0.1",
-      "url": "https://github.com/nagisa-win/oppo-camera-normalization/releases/tag/v1.0.1",
+      "url": "https://github.com/dev-nagisa/oppo-camera-normalization/releases/tag/v1.0.1",
       "at": "2026-10-27"
     },
     {
       "repo": "better-coloros",
       "tag": "v1.0.0",
       "name": "Release v1.0.0",
-      "url": "https://github.com/nagisa-win/better-coloros/releases/tag/v1.0.0",
+      "url": "https://github.com/dev-nagisa/better-coloros/releases/tag/v1.0.0",
       "at": "2026-10-27"
     },
     {
       "repo": "better-coloros",
       "tag": "v1.0.1",
       "name": "Release v1.0.1",
-      "url": "https://github.com/nagisa-win/better-coloros/releases/tag/v1.0.1",
+      "url": "https://github.com/dev-nagisa/better-coloros/releases/tag/v1.0.1",
       "at": "2026-10-27"
     }
   ],

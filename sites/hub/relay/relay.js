@@ -121,7 +121,7 @@ const DICT = {
     "cta.title": "下一步：把它接到你自己的 agent 上",
     "cta.sub":
       "仓库里有 API 契约、部署手册、威胁模型和测试说明。想先看效果，就照上面的四步起一个实例，用两个账号互发一条请求试试。",
-    "act.repo": "nagisa-win/agent-relay",
+    "act.repo": "dev-nagisa/agent-relay",
     "act.deploy": "部署手册",
     "foot.left": "AGENT RELAY · 自托管 · 人工审核在环",
     "role.alice": "alice 视角",
@@ -276,7 +276,7 @@ const DICT = {
     "cta.title": "Next: point your own agent at it",
     "cta.sub":
       "The repo carries the API contract, deployment guide, threat model and testing notes. To see it work, stand up an instance with the four steps above and send one request between two accounts.",
-    "act.repo": "nagisa-win/agent-relay",
+    "act.repo": "dev-nagisa/agent-relay",
     "act.deploy": "Deployment guide",
     "foot.left": "AGENT RELAY · SELF-HOSTED · HUMAN IN THE LOOP",
     "role.alice": "as alice",
