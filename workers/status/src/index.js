@@ -67,7 +67,7 @@ async function probe(site) {
   }
 }
 
-/** 把一次巡检的结果折叠进 latest 与每个站点的历史环 */
+/** 把一次巡检的结果折叠进 latest 与历史环；历史合并成一个键写入，每天仅 2 次写/轮，避开 KV 免费额度 1000 次/天 */
 async function runChecks(env) {
   const results = await Promise.all(SITES.map(probe));
 
@@ -77,15 +77,15 @@ async function runChecks(env) {
   const at = new Date().toISOString();
   await env.STATUS.put("latest", JSON.stringify({ at, sites }));
 
-  await Promise.all(
-    results.map(async (r) => {
-      const key = `hist:${r.host}`;
-      const hist = (await env.STATUS.get(key, "json")) || [];
-      hist.push({ t: r.at, up: r.up, ms: r.ms, code: r.code });
-      // 只留最近 96 次（15 分钟一次 = 24 小时）
-      await env.STATUS.put(key, JSON.stringify(hist.slice(-96)), { expirationTtl: 60 * 60 * 24 * 8 });
-    })
-  );
+  // 所有站点共用一条 hist，一次 put 写完（96 轮/天 → 192 次写，而非 1056 次）
+  const history = (await env.STATUS.get("hist", "json")) || {};
+  for (const r of results) {
+    const hist = history[r.host] || [];
+    hist.push({ t: r.at, up: r.up, ms: r.ms, code: r.code });
+    // 只留最近 96 次（15 分钟一次 = 24 小时）
+    history[r.host] = hist.slice(-96);
+  }
+  await env.STATUS.put("hist", JSON.stringify(history), { expirationTtl: 60 * 60 * 24 * 8 });
 
   return { at, sites };
 }
@@ -190,8 +190,8 @@ export default {
 
     if (url.pathname === "/api/history") {
       const host = url.searchParams.get("host") || "8o.nz";
-      const hist = (await env.STATUS.get(`hist:${host}`, "json")) || [];
-      return json({ host, points: hist });
+      const all = (await env.STATUS.get("hist", "json")) || {};
+      return json({ host, points: all[host] || [] });
     }
 
     // 手动触发一次巡检，方便调试（有 404 保护，不影响正常访问）
@@ -202,10 +202,7 @@ export default {
 
     if (url.pathname === "/" || url.pathname === "/index.html") {
       const latest = (await env.STATUS.get("latest", "json")) || { sites: {}, at: null };
-      const history = {};
-      for (const site of SITES) {
-        history[site.host] = (await env.STATUS.get(`hist:${site.host}`, "json")) || [];
-      }
+      const history = (await env.STATUS.get("hist", "json")) || {};
       return new Response(renderPage(latest, history), {
         headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=60" },
       });
