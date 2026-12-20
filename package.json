@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "8o.nz 站点矩阵：门户、实验室、工具站与边缘服务",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22"
   },

@@ -83,7 +83,7 @@ npm run setup    # 等价于 git config core.hooksPath .githooks，克隆后执�
 
 ## 许可
 
-代码 MIT。第三方素材、字体与数据版权归各自权利人。
+代码 MITNC-1.0。第三方素材、字体与数据版权归各自权利人。
 
 ## 实验室舱段
 
